@@ -1,0 +1,12 @@
+{
+  "slug": "indianapolis-audit",
+  "nodeId": "indianapolis-audit",
+  "title": "Indianapolis spending audit",
+  "shortLabel": "Indianapolis audit",
+  "question": "Where does Indianapolis's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-indianapolis-audit",
+  "benchmarkToolsSha": null
+}
